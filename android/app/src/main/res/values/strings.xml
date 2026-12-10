@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Photo Resizer</string>
+    <string name="shortcut_main_short_label">Open Main</string>
+    <string name="shortcut_main_long_label">Open Main Activity</string>
+    <string name="shortcut_settings_short_label">Settings</string>
+    <string name="shortcut_settings_long_label">Open Settings</string>
+</resources>
